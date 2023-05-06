@@ -1,0 +1,9 @@
+[!] No `Podfile' found in the project directory.
+
+/usr/local/Cellar/cocoapods/1.11.3/libexec/gems/cocoapods-1.11.3/lib/cocoapods/command.rb:161:in `verify_podfile_exists!'
+/usr/local/Cellar/cocoapods/1.11.3/libexec/gems/cocoapods-1.11.3/lib/cocoapods/command/update.rb:44:in `run'
+/usr/local/Cellar/cocoapods/1.11.3/libexec/gems/claide-1.1.0/lib/claide/command.rb:334:in `run'
+/usr/local/Cellar/cocoapods/1.11.3/libexec/gems/cocoapods-1.11.3/lib/cocoapods/command.rb:52:in `run'
+/usr/local/Cellar/cocoapods/1.11.3/libexec/gems/cocoapods-1.11.3/bin/pod:55:in `<top (required)>'
+/usr/local/Cellar/cocoapods/1.11.3/libexec/bin/pod:23:in `load'
+/usr/local/Cellar/cocoapods/1.11.3/libexec/bin/pod:23:in `<main>'

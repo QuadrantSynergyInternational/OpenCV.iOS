@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|  
     s.name              = 'QSI-OpenCVMinimal'
-    s.version           = '3.4.13'
+    s.version           = '4.9.0'
     s.summary           = 'Custom build OpenCV with minimal bundle'
     s.homepage          = 'https://quadrant-si.id'
 
@@ -12,6 +12,4 @@ Pod::Spec.new do |s|
 
     s.ios.deployment_target = '9.0'
     s.ios.vendored_frameworks = 'opencv2.framework'
-    s.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64' }
-    s.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64' }
 end  
